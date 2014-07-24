@@ -1,0 +1,1 @@
+DS Solr allows for different ways of getting your SOLR data into your templates. It makes no assumptions on what you are trying to do.
